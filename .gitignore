@@ -1,0 +1,31 @@
+# Crear .gitignore para ESP32
+cat > .gitignore << 'EOF'
+# PlatformIO build directories
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+
+# Compiled files
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Dependencies
+lib_deps/
+.pio/libdeps/
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# PlatformIO cache
+.cache/
+EOF
